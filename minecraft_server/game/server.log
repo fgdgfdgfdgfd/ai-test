@@ -1,0 +1,15 @@
+2026-02-14 00:10:10 [INFO] Starting minecraft server version 0.2.8
+2026-02-14 00:10:10 [INFO] Loading properties
+2026-02-14 00:10:10 [WARNING] server.properties does not exist
+2026-02-14 00:10:10 [INFO] Generating new properties file
+2026-02-14 00:10:10 [INFO] Starting Minecraft server on *:25565
+2026-02-14 00:10:10 [WARNING] Failed to load ban list: java.io.FileNotFoundException: banned-players.txt (Не удается найти указанный файл)
+2026-02-14 00:10:10 [WARNING] Failed to load ip ban list: java.io.FileNotFoundException: banned-ips.txt (Не удается найти указанный файл)
+2026-02-14 00:10:10 [WARNING] Failed to load ip ban list: java.io.FileNotFoundException: ops.txt (Не удается найти указанный файл)
+2026-02-14 00:10:10 [INFO] Preparing level "world"
+2026-02-14 00:10:10 [INFO] Preparing start region
+2026-02-14 00:10:43 [INFO] Done! For help, type "help" or "?"
+2026-02-14 00:10:50 [WARNING] Can't keep up! Did the system time change, or is the server overloaded?
+2026-02-14 00:10:53 [INFO] /127.0.0.1:59176 lost connection
+2026-02-14 00:10:54 [WARNING] Can't keep up! Did the system time change, or is the server overloaded?
+2026-02-14 00:10:57 [WARNING] Can't keep up! Did the system time change, or is the server overloaded?
